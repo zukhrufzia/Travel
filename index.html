@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- meta ink -->
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+     <!-- bootstrap css -->
+ <link rel="stylesheet" href="css/bootstrap.css">
+ <!-- font awesome -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <!-- google font -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ <!-- stylesheet -->
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- navbar start-->
+    <nav class="navbar navbar-expand-lg" id="navbar">
+        <div class="container">
+          <a class="navbar-brand" href="index.html" id="logo"><span>T</span>ravel</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span><i class="fa-solid fa-bars"></i></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#book">Book</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#packages">Packages</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#services">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#gallery">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+            </ul>
+            <form class="d-flex">
+              <input class="form-control me-2" type="text" placeholder="Search">
+              <button class="btn btn-primary" type="button">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+<!-- navbar end -->
+
+
+<!-- /* home section start */ -->
+<div class="home">
+  <div class="content">
+    <h5>Welcome To world</h5>
+    <h1>Visit <span class="changecontent"></span></h1>
+    <p>Explore the world's most stunning destinations with our expertly curated tours,<br> designed to offer unforgettable experiences. Whether you're seeking adventure,<br>
+       relaxation, or cultural immersion, we make every journey extraordinary.</p>
+      <a href="#book">Book Place</a>
+  </div>
+</div>
+<!-- /* home section end*/ -->
+
+<!-- book section start -->
+<section class="book" id="book">
+  <div class="container">
+    <div class="main-text">
+      <h1><span>B</span>ook</h1>
+    </div>
+    <div class="row">
+  <div class="col md-6 py-3 py-md-0">
+<div class="card">
+  <img src="images/card1.webp" alt="">
+</div>
+  </div>
+  <div class="col md-6 py-3 py-md-0">
+    <form action="">
+      <input type="text" class="form-control" placeholder="Where To" required><br>
+      <input type="text" class="form-control" placeholder="How Many" required><br>
+      <input type="date" class="form-control" placeholder="Arrivals" required><br>
+      <input type="date" class="form-control" placeholder="Leaving" required><br>
+      <textarea class="form-control" rows="5"  name="text"  placeholder="Enter Your Name and Details"></textarea>
+      <input type="submit" value="Book Now" class="submit" required>
+    </form>
+    </div>
+  </div>
+
+</section>
+
+
+ <!-- book section end -->
+
+ <!-- packages section start -->
+<section class="packages" id="packages">
+<div class="container">
+  <div class="main-txt">
+<h1><span>P</span>ackages</h1>
+  </div>
+  <div class="row" style="margin-top: 30px;">
+    <!-- card 1 -->
+    <div class="col-md-4 py-3 py-md-0">
+<div class="card">
+  <img src="images/uk.jpeg" alt="">
+  <div class="card-body">
+    <h3>United Kingdom</h3>
+    <p>
+      Discover the UK's rich history, stunning sights, and vibrant cities with our guided tours.</p>
+      <div class="star">
+        <i class="fa-solid fa-star checked"></i>
+        <i class="fa-solid fa-star checked"></i>
+        <i class="fa-solid fa-star checked"></i>
+        <i class="fa-solid fa-star "></i>
+        <i class="fa-solid fa-star "></i>
+      </div>
+      <h6>price:<strong>$500</strong></h6>
+      <a href="#book">Book Now</a>
+  </div>
+</div>
+    </div>
+    <!-- card 2 -->
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/france.jpeg" alt="">
+        <div class="card-body">
+          <h3>France</h3>
+          <p>
+            
+Experience the beauty, romance, and culture of France with our expertly guided tours through iconic cities and picturesque landscapes.</p>
+            <div class="star">
+              <i class="fa-solid fa-star checked"></i>
+              <i class="fa-solid fa-star checked"></i>
+              <i class="fa-solid fa-star checked"></i>
+              <i class="fa-solid fa-star "></i>
+              <i class="fa-solid fa-star "></i>
+            </div>
+            <h6>price:<strong>$600</strong></h6>
+            <a href="#book">Book Now</a>
+        </div>
+      </div>
+          </div>
+     <!-- card 3 -->
+     <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/pak.jpeg" alt="">
+        <div class="card-body">
+          <h3>Pakistan</h3>
+          <p>
+            Discover the UK's rich history, stunning sights, and vibrant cities with our guided tours.</p>
+            <div class="star">
+              <i class="fa-solid fa-star checked"></i>
+              <i class="fa-solid fa-star checked"></i>
+              <i class="fa-solid fa-star checked"></i>
+              <i class="fa-solid fa-star "></i>
+              <i class="fa-solid fa-star "></i>
+            </div>
+            <h6>price:<strong>$550</strong></h6>
+            <a href="#book">Book Now</a>
+        </div>
+      </div>
+          </div>
+  
+</div>
+
+<div class="row" style="margin-top: 30px;">
+  <!-- card 4-->
+  <div class="col-md-4 py-3 py-md-0">
+<div class="card">
+<img src="images/united states.jpeg" alt="">
+<div class="card-body">
+  <h3>United States</h3>
+  <p>
+    Discover the UK's rich history, stunning sights, and vibrant cities with our guided tours.</p>
+    <div class="star">
+      <i class="fa-solid fa-star checked"></i>
+      <i class="fa-solid fa-star checked"></i>
+      <i class="fa-solid fa-star checked"></i>
+      <i class="fa-solid fa-star "></i>
+      <i class="fa-solid fa-star "></i>
+    </div>
+    <h6>price:<strong>$700</strong></h6>
+    <a href="#book">Book Now</a>
+</div>
+</div>
+  </div>
+  <!-- card 5 -->
+  <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="images/mexico.jpeg" alt="">
+      <div class="card-body">
+        <h3>Mexico</h3>
+        <p>
+          Discover the UK's rich history, stunning sights, and vibrant cities with our guided tours.</p>
+          <div class="star">
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star "></i>
+            <i class="fa-solid fa-star "></i>
+          </div>
+          <h6>price:<strong>$600</strong></h6>
+          <a href="#book">Book Now</a>
+      </div>
+    </div>
+        </div>
+   <!-- card 6 -->
+   <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="images/italy.jpeg" alt="">
+      <div class="card-body">
+        <h3>Italy</h3>
+        <p>
+          Discover the UK's rich history, stunning sights, and vibrant cities with our guided tours.</p>
+          <div class="star">
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star "></i>
+            <i class="fa-solid fa-star "></i>
+          </div>
+          <h6>price:<strong>$650</strong></h6>
+          <a href="#book">Book Now</a>
+      </div>
+    </div>
+        </div>
+
+</div>
+
+
+
+<div class="row" style="margin-top: 30px;">
+  <!-- card 7-->
+  <div class="col-md-4 py-3 py-md-0">
+<div class="card">
+<img src="images/india.jpeg" alt="">
+<div class="card-body">
+  <h3>India</h3>
+  <p>
+    Discover the UK's rich history, stunning sights, and vibrant cities with our guided tours.</p>
+    <div class="star">
+      <i class="fa-solid fa-star checked"></i>
+      <i class="fa-solid fa-star checked"></i>
+      <i class="fa-solid fa-star checked"></i>
+      <i class="fa-solid fa-star "></i>
+      <i class="fa-solid fa-star "></i>
+    </div>
+    <h6>price:<strong>$500</strong></h6>
+    <a href="#book">Book Now</a>
+</div>
+</div>
+  </div>
+  <!-- card 8 -->
+  <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="images/german.jpeg" alt="">
+      <div class="card-body">
+        <h3>Germany</h3>
+        <p>
+          Discover the UK's rich history, stunning sights, and vibrant cities with our guided tours.</p>
+          <div class="star">
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star "></i>
+            <i class="fa-solid fa-star "></i>
+          </div>
+          <h6>price:<strong>$800</strong></h6>
+          <a href="#book">Book Now</a>
+      </div>
+    </div>
+        </div>
+   <!-- card 9-->
+   <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="images/spain.jpeg" alt="">
+      <div class="card-body">
+        <h3>Spain</h3>
+        <p>
+          Discover the UK's rich history, stunning sights, and vibrant cities with our guided tours.</p>
+          <div class="star">
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star checked"></i>
+            <i class="fa-solid fa-star "></i>
+            <i class="fa-solid fa-star "></i>
+          </div>
+          <h6>price:<strong>$750</strong></h6>
+          <a href="#book">Book Now</a>
+      </div>
+    </div>
+        </div>
+
+</div>
+
+</div>
+</section>
+
+   <!-- packages section end-->
+
+   <!-- services section start -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="main-text">
+        <h1><span>S</span>ervices</h1>
+      </div>
+      <div class="row" style="margin-top: 20px;">
+        <div class="col-md-4 py-3 py-md-0">
+          <div class="card">
+            <i class="fa-solid fa-hotel"></i>
+         
+          <div class="card-body">
+            <h3>Affordable Hotel</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis, fugiat.</p>
+          </div>
+        </div>
+        </div>
+
+
+
+        <div class="col-md-4 py-3 py-md-0">
+          <div class="card">
+            <i class="fa-solid fa-utensils"></i>
+         
+          <div class="card-body">
+            <h3>Food And Drinks</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis, fugiat.</p>
+          </div>
+        </div>
+        </div>
+
+
+        <div class="col-md-4 py-3 py-md-0">
+          <div class="card">
+            <i class="fa-solid fa-bullhorn"></i>
+         
+          <div class="card-body">
+            <h3>Safety Guides</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis, fugiat.</p>
+          </div>
+        </div>
+        </div>
+
+
+      </div>
+<!-- container 2 -->
+      <div class="row" style="margin-top: 20px;">
+        <div class="col-md-4 py-3 py-md-0">
+          <div class="card">
+            <i class="fa-solid fa-globe-asia"></i>
+         
+          <div class="card-body">
+            <h3>Around The World </h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis, fugiat.</p>
+          </div>
+        </div>
+        </div>
+
+
+
+        <div class="col-md-4 py-3 py-md-0">
+          <div class="card">
+            <i class="fa-solid fa-plane"></i>
+         
+          <div class="card-body">
+            <h3>Fastest Travel</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis, fugiat.</p>
+          </div>
+        </div>
+        </div>
+
+
+        <div class="col-md-4 py-3 py-md-0">
+          <div class="card">
+            <i class="fa-solid fa-hiking"></i>
+         
+          <div class="card-body">
+            <h3>Adnentures</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis, fugiat.</p>
+          </div>
+        </div>
+        </div>
+
+
+      </div>
+    </div>
+
+  </section>
+
+      <!-- services section send -->
+       <!-- gallery section start -->
+<section class="gallery" id="gallery">
+<div class="container">
+  <div class="main-text">
+    <h1><span>G</span>allery</h1>
+  </div>
+  <div class="row" style="margin-top: 30px;">
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+<img src="images/gal1.jpeg" alt="">
+      </div>
+    </div>
+    <!-- 2 -->
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+<img src="images/gal2.jpeg" alt="" >
+      </div>
+    </div>
+    <!-- 3 -->
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+<img src="images/gal3.jpeg" alt="">
+      </div>
+    </div>
+    <!-- 4 -->
+    <div class="row" style="margin-top: 30px;">
+      <div class="col-md-4 py-3 py-md-0">
+        <div class="card">
+  <img src="images/gal4.jpeg" alt="">
+        </div>
+      </div>
+      <!-- 5 -->
+      <div class="col-md-4 py-3 py-md-0">
+        <div class="card">
+  <img src="images/gal5.jpeg" alt="">
+        </div>
+      </div>
+      <!-- 6 -->
+      <div class="col-md-4 py-3 py-md-0">
+        <div class="card">
+  <img src="images/gal6.jpeg" alt="">
+        </div>
+      </div>
+  </div>
+</div>
+</section>
+         <!-- gallery section start -->
+
+         <!-- about section start -->
+          <section class="about" id="about">
+            <div class="container">
+              <div class="main-text">
+                <h1><span>A</span>bout</h1>
+              </div>
+              <div class="row">
+                <div class="col-md-6 py-3 py-md-0">
+                  <div class="card">
+                  <img src="images/about.avif" alt=""> 
+                </div> 
+                </div>
+
+                  <div class="col-md-6 py-3 py-md-0">
+                  <h3>How Travel Agency Work</h3>
+                  <p>
+                    At [our agency], we make travel simple and stress-free. From the moment you reach out, we listen to your needs
+                     and preferences to create a personalized itinerary tailored to your dream trip. We handle all the details, 
+                     from booking flights and accommodations to arranging exciting local experiences, ensuring every aspect of your
+                      journey is taken care of. While you're on your trip, we're always available to offer support or recommendations,
+                       making sure your experience is seamless and memorable. Let us manage the planning so you can focus on enjoying 
+                       your adventure.</p>
+                    <button id="about-btn">Read More</button>
+                </div> 
+                </div>
+                
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </section>
+         <!-- about section end-->
+          <!-- footer start -->
+            <footer id="footer">
+              <h1><span>T</span>ravel</h1>
+              <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis, qui?</p>
+              <div class="social-icons">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <div class="credit">
+                 <p> Design by <a href="#">Zukhruf</a></p>
+                </div>
+                <div class="copyright">
+                  <p>&copy;copyright Zukhruf zia.All rights reserved</p>
+                </div>
+              </div>
+
+            </footer>
+
+
+
+            <!-- footer end -->
+     <!-- bootstrap js -->
+ <link rel="stylesheet" href="css/bootstrap.js">
+ <!-- popper js -->
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+</body>
+</html>
